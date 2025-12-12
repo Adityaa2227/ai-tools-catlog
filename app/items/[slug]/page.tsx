@@ -64,7 +64,7 @@ export default function ToolPage({ params }: { params: { slug: string } }) {
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
             />
             <div className="flex flex-col md:flex-row gap-8 items-start">
-// ... rest of the component
+
                 <div className="w-full md:w-auto flex-shrink-0">
                     <div className="w-32 h-32 md:w-40 md:h-40 rounded-2xl bg-gradient-to-br from-blue-100 to-indigo-100 dark:from-slate-700 dark:to-slate-600 flex items-center justify-center text-4xl overflow-hidden shadow-lg border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-300">
                         <ToolIcon
