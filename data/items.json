@@ -1,0 +1,962 @@
+[
+    {
+        "id": "1",
+        "slug": "chatgpt",
+        "name": "ChatGPT",
+        "category": "Chatbot",
+        "pricing": "Freemium",
+        "logo": "/logos/chatgpt.png",
+        "description": "An advanced conversational AI capable of answering questions, writing content, and assisting with tasks.",
+        "rating": 4.9,
+        "created_at": "2022-11-30",
+        "tags": [
+            "chatbot",
+            "assistant",
+            "general-purpose"
+        ]
+    },
+    {
+        "id": "2",
+        "slug": "midjourney",
+        "name": "Midjourney",
+        "category": "Vision",
+        "pricing": "Paid",
+        "logo": "/logos/midjourney.png",
+        "description": "Generates high-quality, artistic images from text prompts through Discord.",
+        "rating": 4.8,
+        "created_at": "2022-07-12",
+        "tags": [
+            "image-generation",
+            "art",
+            "discord"
+        ]
+    },
+    {
+        "id": "3",
+        "slug": "jasper",
+        "name": "Jasper",
+        "category": "Writing",
+        "pricing": "Paid",
+        "logo": "/logos/jasper.png",
+        "description": "AI copywriter that helps you write marketing content, blog posts, and emails faster.",
+        "rating": 4.7,
+        "created_at": "2021-01-15",
+        "tags": [
+            "copywriting",
+            "marketing",
+            "content-creation"
+        ]
+    },
+    {
+        "id": "4",
+        "slug": "github-copilot",
+        "name": "GitHub Copilot",
+        "category": "Code",
+        "pricing": "Paid",
+        "logo": "/logos/github-copilot.png",
+        "description": "Your AI pair programmer that suggests code and entire functions in real-time.",
+        "rating": 4.8,
+        "created_at": "2021-06-29",
+        "tags": [
+            "coding",
+            "autocomplete",
+            "productivity"
+        ]
+    },
+    {
+        "id": "5",
+        "slug": "suno",
+        "name": "Suno",
+        "category": "Music",
+        "pricing": "Freemium",
+        "logo": "/logos/suno.png",
+        "description": "Create realistic songs and music from text descriptions in seconds.",
+        "rating": 4.6,
+        "created_at": "2023-12-20",
+        "tags": [
+            "music-generation",
+            "audio",
+            "creative"
+        ]
+    },
+    {
+        "id": "6",
+        "slug": "perplexity",
+        "name": "Perplexity",
+        "category": "Research",
+        "pricing": "Freemium",
+        "logo": "/logos/perplexity.png",
+        "description": "A conversational search engine that answers queries with citations and up-to-date information.",
+        "rating": 4.8,
+        "created_at": "2022-08-01",
+        "tags": [
+            "search",
+            "research",
+            "citations"
+        ]
+    },
+    {
+        "id": "7",
+        "slug": "notion-ai",
+        "name": "Notion AI",
+        "category": "Productivity",
+        "pricing": "Paid",
+        "logo": "/logos/notion-ai.png",
+        "description": "Integrated AI assistant within Notion for writing, summarizing, and brainstorming.",
+        "rating": 4.7,
+        "created_at": "2023-02-22",
+        "tags": [
+            "productivity",
+            "writing",
+            "organization"
+        ]
+    },
+    {
+        "id": "8",
+        "slug": "openai-api",
+        "name": "OpenAI API",
+        "category": "API tools",
+        "pricing": "Paid",
+        "logo": "/logos/openai-api.png",
+        "description": "Access state-of-the-art AI models like GPT-4 and DALL-E for your own applications.",
+        "rating": 4.9,
+        "created_at": "2020-06-11",
+        "tags": [
+            "api",
+            "developer",
+            "infrastructure"
+        ]
+    },
+    {
+        "id": "9",
+        "slug": "stable-diffusion",
+        "name": "Stable Diffusion",
+        "category": "Vision",
+        "pricing": "Free",
+        "logo": "/logos/stable-diffusion.png",
+        "description": "Open-source latent text-to-image diffusion model capable of generating photo-realistic images.",
+        "rating": 4.7,
+        "created_at": "2022-08-22",
+        "tags": [
+            "open-source",
+            "image-generation",
+            "local"
+        ]
+    },
+    {
+        "id": "10",
+        "slug": "claude",
+        "name": "Claude",
+        "category": "Chatbot",
+        "pricing": "Freemium",
+        "logo": "/logos/claude.png",
+        "description": "A helpful and harmless AI assistant from Anthropic with a large context window.",
+        "rating": 4.8,
+        "created_at": "2023-03-14",
+        "tags": [
+            "chatbot",
+            "assistant",
+            "safe-ai"
+        ]
+    },
+    {
+        "id": "11",
+        "slug": "grammarly-go",
+        "name": "GrammarlyGO",
+        "category": "Writing",
+        "pricing": "Freemium",
+        "logo": "/logos/grammarly-go.png",
+        "description": "AI communication assistant that helps you compose, rewrite, and reply intelligently.",
+        "rating": 4.6,
+        "created_at": "2023-04-01",
+        "tags": [
+            "grammar",
+            "email",
+            "writing"
+        ]
+    },
+    {
+        "id": "12",
+        "slug": "copy-ai",
+        "name": "Copy.ai",
+        "category": "Writing",
+        "pricing": "Freemium",
+        "logo": "/logos/copy-ai.png",
+        "description": "Generates high-quality copy for ads, social media, blogs, and detailed emails.",
+        "rating": 4.5,
+        "created_at": "2020-10-15",
+        "tags": [
+            "copywriting",
+            "marketing",
+            "social-media"
+        ]
+    },
+    {
+        "id": "13",
+        "slug": "runway",
+        "name": "Runway",
+        "category": "Vision",
+        "pricing": "Freemium",
+        "logo": "/logos/runway.png",
+        "description": "Advanced video editing and generation tools powered by generative AI.",
+        "rating": 4.7,
+        "created_at": "2018-12-01",
+        "tags": [
+            "video",
+            "editing",
+            "creative"
+        ]
+    },
+    {
+        "id": "14",
+        "slug": "elevenlabs",
+        "name": "ElevenLabs",
+        "category": "Music",
+        "pricing": "Freemium",
+        "logo": "/logos/elevenlabs.png",
+        "description": "Realistic and versatile AI speech software for creators and publishers.",
+        "rating": 4.9,
+        "created_at": "2023-01-20",
+        "tags": [
+            "voice",
+            "tts",
+            "audio"
+        ]
+    },
+    {
+        "id": "15",
+        "slug": "hugging-face",
+        "name": "Hugging Face",
+        "category": "API tools",
+        "pricing": "Free",
+        "logo": "/logos/hugging-face.png",
+        "description": "The community reference for open-source ML models, datasets, and demos.",
+        "rating": 4.9,
+        "created_at": "2016-11-01",
+        "tags": [
+            "hub",
+            "open-source",
+            "models"
+        ]
+    },
+    {
+        "id": "16",
+        "slug": "replit-ghostwriter",
+        "name": "Replit Ghostwriter",
+        "category": "Code",
+        "pricing": "Paid",
+        "logo": "/logos/replit-ghostwriter.png",
+        "description": "An AI pair programmer integrated directly into the Replit online IDE.",
+        "rating": 4.5,
+        "created_at": "2022-09-08",
+        "tags": [
+            "coding",
+            "ide",
+            "web-based"
+        ]
+    },
+    {
+        "id": "17",
+        "slug": "tabnine",
+        "name": "Tabnine",
+        "category": "Code",
+        "pricing": "Freemium",
+        "logo": "/logos/tabnine.png",
+        "description": "AI code completion tool that works in your IDE and learns from your codebase.",
+        "rating": 4.4,
+        "created_at": "2018-11-01",
+        "tags": [
+            "coding",
+            "autocomplete",
+            "private"
+        ]
+    },
+    {
+        "id": "18",
+        "slug": "canva-magic",
+        "name": "Canva Magic Studio",
+        "category": "Vision",
+        "pricing": "Freemium",
+        "logo": "/logos/canva-magic.png",
+        "description": "A suite of AI design tools integrated into Canva for generating and editing visuals.",
+        "rating": 4.7,
+        "created_at": "2023-10-04",
+        "tags": [
+            "design",
+            "graphics",
+            "easy-to-use"
+        ]
+    },
+    {
+        "id": "19",
+        "slug": "beautiful-ai",
+        "name": "Beautiful.ai",
+        "category": "Productivity",
+        "pricing": "Paid",
+        "logo": "/logos/beautiful-ai.png",
+        "description": "Presentation software that uses AI to design beautiful slides automatically.",
+        "rating": 4.6,
+        "created_at": "2018-05-15",
+        "tags": [
+            "presentations",
+            "design",
+            "business"
+        ]
+    },
+    {
+        "id": "20",
+        "slug": "phind",
+        "name": "Phind",
+        "category": "Code",
+        "pricing": "Free",
+        "logo": "/logos/phind.png",
+        "description": "An AI search engine optimized for developers and technical questions.",
+        "rating": 4.7,
+        "created_at": "2023-02-10",
+        "tags": [
+            "search",
+            "developer",
+            "coding"
+        ]
+    },
+    {
+        "id": "21",
+        "slug": "writesonic",
+        "name": "Writesonic",
+        "category": "Writing",
+        "pricing": "Freemium",
+        "logo": "/logos/writesonic.png",
+        "description": "AI writer for SEO-friendly content, blogs, and marketing copy.",
+        "rating": 4.6,
+        "created_at": "2020-10-01",
+        "tags": [
+            "seo",
+            "blogging",
+            "marketing"
+        ]
+    },
+    {
+        "id": "22",
+        "slug": "character-ai",
+        "name": "Character.AI",
+        "category": "Chatbot",
+        "pricing": "Freemium",
+        "logo": "/logos/character-ai.png",
+        "description": "Chat with AI characters that have unique personalities and traits.",
+        "rating": 4.7,
+        "created_at": "2022-09-16",
+        "tags": [
+            "entertainment",
+            "personas",
+            "chat"
+        ]
+    },
+    {
+        "id": "23",
+        "slug": "otter-ai",
+        "name": "Otter.ai",
+        "category": "Productivity",
+        "pricing": "Freemium",
+        "logo": "/logos/otter-ai.png",
+        "description": "AI meeting assistant that records, transcribes, and summarizes meetings.",
+        "rating": 4.6,
+        "created_at": "2018-02-01",
+        "tags": [
+            "transcription",
+            "meetings",
+            "notes"
+        ]
+    },
+    {
+        "id": "24",
+        "slug": "fireflies-ai",
+        "name": "Fireflies.ai",
+        "category": "Productivity",
+        "pricing": "Freemium",
+        "logo": "/logos/fireflies-ai.png",
+        "description": "Automate your meeting notes, transcribing voice conversations in real-time.",
+        "rating": 4.5,
+        "created_at": "2019-06-01",
+        "tags": [
+            "meetings",
+            "automation",
+            "transcription"
+        ]
+    },
+    {
+        "id": "25",
+        "slug": "synthesia",
+        "name": "Synthesia",
+        "category": "Vision",
+        "pricing": "Paid",
+        "logo": "/logos/synthesia.png",
+        "description": "Create professional videos with AI avatars and voiceovers in multiple languages.",
+        "rating": 4.6,
+        "created_at": "2020-09-01",
+        "tags": [
+            "video-generation",
+            "avatars",
+            "business"
+        ]
+    },
+    {
+        "id": "26",
+        "slug": "mubert",
+        "name": "Mubert",
+        "category": "Music",
+        "pricing": "Freemium",
+        "logo": "/logos/mubert.png",
+        "description": "Royalty-free AI-generated music for content creators and brands.",
+        "rating": 4.4,
+        "created_at": "2017-01-01",
+        "tags": [
+            "music",
+            "stock",
+            "creators"
+        ]
+    },
+    {
+        "id": "27",
+        "slug": "soundraw",
+        "name": "Soundraw",
+        "category": "Music",
+        "pricing": "Paid",
+        "logo": "/logos/soundraw.png",
+        "description": "AI music generator that lets you customize the length, mood, and tempo of tracks.",
+        "rating": 4.5,
+        "created_at": "2020-05-01",
+        "tags": [
+            "music",
+            "customizable",
+            "composition"
+        ]
+    },
+    {
+        "id": "28",
+        "slug": "scholarcy",
+        "name": "Scholarcy",
+        "category": "Research",
+        "pricing": "Freemium",
+        "logo": "/logos/scholarcy.png",
+        "description": "The online article summarizer tool that reads your research articles for you.",
+        "rating": 4.5,
+        "created_at": "2018-08-01",
+        "tags": [
+            "academic",
+            "summarization",
+            "research"
+        ]
+    },
+    {
+        "id": "29",
+        "slug": "elicit",
+        "name": "Elicit",
+        "category": "Research",
+        "pricing": "Freemium",
+        "logo": "/logos/elicit.png",
+        "description": "AI research assistant that helps you find papers and extract key information.",
+        "rating": 4.7,
+        "created_at": "2021-11-01",
+        "tags": [
+            "research",
+            "science",
+            "literature-review"
+        ]
+    },
+    {
+        "id": "30",
+        "slug": "langchain",
+        "name": "LangChain",
+        "category": "API tools",
+        "pricing": "Free",
+        "logo": "/logos/langchain.png",
+        "description": "Framework for developing applications powered by language models.",
+        "rating": 4.8,
+        "created_at": "2022-10-25",
+        "tags": [
+            "framework",
+            "llm",
+            "development"
+        ]
+    },
+    {
+        "id": "31",
+        "slug": "pinecone",
+        "name": "Pinecone",
+        "category": "API tools",
+        "pricing": "Freemium",
+        "logo": "/logos/pinecone.png",
+        "description": "Vector database for building high-performance vector search applications.",
+        "rating": 4.7,
+        "created_at": "2019-01-01",
+        "tags": [
+            "database",
+            "vector",
+            "search"
+        ]
+    },
+    {
+        "id": "32",
+        "slug": "zapier",
+        "name": "Zapier AI",
+        "category": "Productivity",
+        "pricing": "Freemium",
+        "logo": "/logos/zapier.png",
+        "description": "Automate workflows by connecting your apps and services with AI logic.",
+        "rating": 4.8,
+        "created_at": "2012-08-01",
+        "tags": [
+            "automation",
+            "integration",
+            "workflow"
+        ]
+    },
+    {
+        "id": "33",
+        "slug": "rytr",
+        "name": "Rytr",
+        "category": "Writing",
+        "pricing": "Freemium",
+        "logo": "/logos/rytr.png",
+        "description": "An AI writing assistant that helps you create high-quality content, in just a few seconds.",
+        "rating": 4.4,
+        "created_at": "2021-04-01",
+        "tags": [
+            "writing",
+            "blogging",
+            "affordable"
+        ]
+    },
+    {
+        "id": "34",
+        "slug": "quillbot",
+        "name": "QuillBot",
+        "category": "Writing",
+        "pricing": "Freemium",
+        "logo": "/logos/quillbot.png",
+        "description": "AI-powered paraphrasing tool to rewrite and enhance your sentences.",
+        "rating": 4.6,
+        "created_at": "2017-08-01",
+        "tags": [
+            "paraphrasing",
+            "grammar",
+            "student"
+        ]
+    },
+    {
+        "id": "35",
+        "slug": "gamma",
+        "name": "Gamma",
+        "category": "Productivity",
+        "pricing": "Freemium",
+        "logo": "/logos/gamma.png",
+        "description": "A new medium for presenting ideas, powered by AI. Create beautiful decks in minutes.",
+        "rating": 4.7,
+        "created_at": "2022-11-01",
+        "tags": [
+            "presentations",
+            "design",
+            "documents"
+        ]
+    },
+    {
+        "id": "36",
+        "slug": "adobe-firefly",
+        "name": "Adobe Firefly",
+        "category": "Vision",
+        "pricing": "Freemium",
+        "logo": "/logos/adobe-firefly.png",
+        "description": "Family of creative generative AI models coming to Adobe products.",
+        "rating": 4.7,
+        "created_at": "2023-03-21",
+        "tags": [
+            "image-generation",
+            "design",
+            "adobe"
+        ]
+    },
+    {
+        "id": "37",
+        "slug": "deepgram",
+        "name": "Deepgram",
+        "category": "API tools",
+        "pricing": "Paid",
+        "logo": "/logos/deepgram.png",
+        "description": "Speech-to-text API for enterprises, offering speed and accuracy.",
+        "rating": 4.6,
+        "created_at": "2015-01-01",
+        "tags": [
+            "api",
+            "transcription",
+            "voice"
+        ]
+    },
+    {
+        "id": "38",
+        "slug": "assemblyai",
+        "name": "AssemblyAI",
+        "category": "API tools",
+        "pricing": "Paid",
+        "logo": "/logos/assemblyai.png",
+        "description": "API for speech recognition and audio intelligence.",
+        "rating": 4.6,
+        "created_at": "2017-09-01",
+        "tags": [
+            "api",
+            "audio",
+            "analysis"
+        ]
+    },
+    {
+        "id": "39",
+        "slug": "leonardo-ai",
+        "name": "Leonardo.Ai",
+        "category": "Vision",
+        "pricing": "Freemium",
+        "logo": "/logos/leonardo-ai.png",
+        "description": "Create production-quality visual assets for your projects with speed and style consistency.",
+        "rating": 4.7,
+        "created_at": "2022-12-01",
+        "tags": [
+            "game-assets",
+            "art",
+            "creative"
+        ]
+    },
+    {
+        "id": "40",
+        "slug": "codeium",
+        "name": "Codeium",
+        "category": "Code",
+        "pricing": "Free",
+        "logo": "/logos/codeium.png",
+        "description": "Free AI code completion and search for every major IDE.",
+        "rating": 4.6,
+        "created_at": "2022-11-01",
+        "tags": [
+            "coding",
+            "free",
+            "plugin"
+        ]
+    },
+    {
+        "id": "41",
+        "slug": "cursor",
+        "name": "Cursor",
+        "category": "Code",
+        "pricing": "Freemium",
+        "logo": "/logos/cursor.png",
+        "description": "The AI-first code editor built to help you write code faster.",
+        "rating": 4.8,
+        "created_at": "2023-01-15",
+        "tags": [
+            "editor",
+            "ide",
+            "coding"
+        ]
+    },
+    {
+        "id": "42",
+        "slug": "chatpdf",
+        "name": "ChatPDF",
+        "category": "Research",
+        "pricing": "Freemium",
+        "logo": "/logos/chatpdf.png",
+        "description": "Chat with any PDF file. Ideal for students and researchers.",
+        "rating": 4.6,
+        "created_at": "2023-03-01",
+        "tags": [
+            "pdf",
+            "student",
+            "analysis"
+        ]
+    },
+    {
+        "id": "43",
+        "slug": "scispace",
+        "name": "SciSpace",
+        "category": "Research",
+        "pricing": "Freemium",
+        "logo": "/logos/scispace.png",
+        "description": "Your AI Copilot to decode any research paper.",
+        "rating": 4.5,
+        "created_at": "2020-01-01",
+        "tags": [
+            "academic",
+            "papers",
+            "science"
+        ]
+    },
+    {
+        "id": "44",
+        "slug": "beatoven",
+        "name": "Beatoven.ai",
+        "category": "Music",
+        "pricing": "Freemium",
+        "logo": "/logos/beatoven.png",
+        "description": "Create customizable royalty-free music for your videos and podcasts.",
+        "rating": 4.4,
+        "created_at": "2021-09-01",
+        "tags": [
+            "music",
+            "content-creation",
+            "royalty-free"
+        ]
+    },
+    {
+        "id": "45",
+        "slug": "aiva",
+        "name": "AIVA",
+        "category": "Music",
+        "pricing": "Freemium",
+        "logo": "/logos/aiva.png",
+        "description": "The Artificial Intelligence Virtual Artist, composing emotional soundtrack music.",
+        "rating": 4.3,
+        "created_at": "2016-01-01",
+        "tags": [
+            "composition",
+            "soundtrack",
+            "classical"
+        ]
+    },
+    {
+        "id": "46",
+        "slug": "clickup-ai",
+        "name": "ClickUp AI",
+        "category": "Productivity",
+        "pricing": "Paid",
+        "logo": "/logos/clickup-ai.png",
+        "description": "AI features integrated into ClickUp to summarize threads and generate tasks.",
+        "rating": 4.5,
+        "created_at": "2023-04-10",
+        "tags": [
+            "project-management",
+            "workflow",
+            "team"
+        ]
+    },
+    {
+        "id": "47",
+        "slug": "mem",
+        "name": "Mem",
+        "category": "Productivity",
+        "pricing": "Freemium",
+        "logo": "/logos/mem.png",
+        "description": "The self-organizing workspace. It connects your notes, tasks, and calendar.",
+        "rating": 4.6,
+        "created_at": "2020-05-01",
+        "tags": [
+            "notes",
+            "knowledge-base",
+            "personal"
+        ]
+    },
+    {
+        "id": "48",
+        "slug": "surfer",
+        "name": "Surfer SEO",
+        "category": "Writing",
+        "pricing": "Paid",
+        "logo": "/logos/surfer.png",
+        "description": "Analyze and optimize your content to rank higher in search engines.",
+        "rating": 4.5,
+        "created_at": "2017-01-01",
+        "tags": [
+            "seo",
+            "optimization",
+            "marketing"
+        ]
+    },
+    {
+        "id": "49",
+        "slug": "anyword",
+        "name": "Anyword",
+        "category": "Writing",
+        "pricing": "Paid",
+        "logo": "/logos/anyword.png",
+        "description": "Data-driven AI copywriting tool that predicts performance.",
+        "rating": 4.4,
+        "created_at": "2013-01-01",
+        "tags": [
+            "copywriting",
+            "ads",
+            "performance"
+        ]
+    },
+    {
+        "id": "50",
+        "slug": "pi",
+        "name": "Pi",
+        "category": "Chatbot",
+        "pricing": "Free",
+        "logo": "/logos/pi.png",
+        "description": "A supportive and empathetic personal AI companion by Inflection.",
+        "rating": 4.7,
+        "created_at": "2023-05-02",
+        "tags": [
+            "companion",
+            "voice",
+            "chat"
+        ]
+    },
+    {
+        "id": "51",
+        "slug": "poe",
+        "name": "Poe",
+        "category": "Chatbot",
+        "pricing": "Freemium",
+        "logo": "/logos/poe.png",
+        "description": "Fast, helpful AI chat from Quora. Access multiple models in one place.",
+        "rating": 4.7,
+        "created_at": "2023-02-01",
+        "tags": [
+            "aggregator",
+            "mobile",
+            "chat"
+        ]
+    },
+    {
+        "id": "52",
+        "slug": "clipdrop",
+        "name": "Clipdrop",
+        "category": "Vision",
+        "pricing": "Freemium",
+        "logo": "/logos/clipdrop.png",
+        "description": "Ecosystem of AI apps for modifying and creating images.",
+        "rating": 4.6,
+        "created_at": "2020-07-01",
+        "tags": [
+            "editing",
+            "tools",
+            "utility"
+        ]
+    },
+    {
+        "id": "53",
+        "slug": "remove-bg",
+        "name": "remove.bg",
+        "category": "Vision",
+        "pricing": "Freemium",
+        "logo": "/logos/remove-bg.png",
+        "description": "Remove image backgrounds automatically in 5 seconds with one click.",
+        "rating": 4.8,
+        "created_at": "2018-01-01",
+        "tags": [
+            "utility",
+            "background",
+            "automation"
+        ]
+    },
+    {
+        "id": "54",
+        "slug": "replicate",
+        "name": "Replicate",
+        "category": "API tools",
+        "pricing": "Paid",
+        "logo": "/logos/replicate.png",
+        "description": "Run open-source machine learning models with a cloud API.",
+        "rating": 4.7,
+        "created_at": "2021-01-01",
+        "tags": [
+            "deployment",
+            "models",
+            "cloud"
+        ]
+    },
+    {
+        "id": "55",
+        "slug": "superhero",
+        "name": "Superhero",
+        "category": "Code",
+        "pricing": "Free",
+        "logo": "/logos/superhero.png",
+        "description": "Fictional AI tool that finds bugs in your code before you write them.",
+        "rating": 5.0,
+        "created_at": "2024-01-01",
+        "tags": [
+            "future",
+            "debugging",
+            "magic"
+        ]
+    },
+    {
+        "id": "56",
+        "slug": "boomy",
+        "name": "Boomy",
+        "category": "Music",
+        "pricing": "Freemium",
+        "logo": "/logos/boomy.png",
+        "description": "Make instant music with AI and share it with the world.",
+        "rating": 4.3,
+        "created_at": "2019-01-01",
+        "tags": [
+            "instant",
+            "publishing",
+            "amateur"
+        ]
+    },
+    {
+        "id": "57",
+        "slug": "consensys",
+        "name": "Consensys",
+        "category": "Research",
+        "pricing": "Paid",
+        "logo": "/logos/consensys.png",
+        "description": "AI search engine for research. Ask a question and get conclusions from papers.",
+        "rating": 4.6,
+        "created_at": "2021-01-01",
+        "tags": [
+            "science",
+            "evidence",
+            "search"
+        ]
+    },
+    {
+        "id": "58",
+        "slug": "taskade",
+        "name": "Taskade",
+        "category": "Productivity",
+        "pricing": "Freemium",
+        "logo": "/logos/taskade.png",
+        "description": "AI-powered productivity platform for teams to map out projects.",
+        "rating": 4.5,
+        "created_at": "2017-01-01",
+        "tags": [
+            "team",
+            "mindmap",
+            "collaboration"
+        ]
+    },
+    {
+        "id": "59",
+        "slug": "imagica",
+        "name": "Imagica",
+        "category": "Code",
+        "pricing": "Free",
+        "logo": "/logos/imagica.png",
+        "description": "Build functional AI apps in minutes without writing code.",
+        "rating": 4.4,
+        "created_at": "2023-01-01",
+        "tags": [
+            "no-code",
+            "builder",
+            "app"
+        ]
+    },
+    {
+        "id": "60",
+        "slug": "voice-flow",
+        "name": "Voiceflow",
+        "category": "Chatbot",
+        "pricing": "Freemium",
+        "logo": "/logos/voice-flow.png",
+        "description": "Collaborative platform for designing, prototyping, and launching AI chat assistants.",
+        "rating": 4.7,
+        "created_at": "2018-01-01",
+        "tags": [
+            "design",
+            "prototype",
+            "conversation"
+        ]
+    }
+]
